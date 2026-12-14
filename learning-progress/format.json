@@ -1,0 +1,20 @@
+{
+  "date": "DD-MM-YYYY",
+  "chapter": "Name of the folder/chapter currently being studied",
+  "user_preferences": [
+    "User's coding style or learning preferences"
+  ],
+  "topics_covered": [
+    {
+      "topic": "Topic name",
+      "status": "completed | in_progress | needs_review",
+      "notes": "Summary of user understanding, questions asked, and mastered concepts"
+    }
+  ],
+  "exercises_completed": [
+    "List of mini exercises completed and verified"
+  ],
+  "next_steps": [
+    "Planned next topics or steps"
+  ]
+}
